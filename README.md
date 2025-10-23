@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/logo 44.png" alt="Logo 44" width="150" style="border-radius:20px;">
+  <img src="./assets/logo44.png" alt="Logo 44" width="150" style="border-radius:20px;">
 </p>
 <div style="display:flex;align-items:center;gap:30px">
 
@@ -43,7 +43,7 @@
 <!-- COLUNA DIREITA -->
 <div style="flex:1;text-align:center">
 
-<img src="./assets/Penguin - Imgur.gif" alt="gif animado" width="175" height="180" />
+<img src="./assets/Penguin-Imgur.gif" alt="gif animado" width="175" height="180" />
 
 </div>
 </div>
