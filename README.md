@@ -34,8 +34,6 @@
 ![Obsidian](https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white)
 
 ---
-
-# GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=tulio44&theme=gotham&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 </div>
