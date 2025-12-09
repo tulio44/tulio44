@@ -38,10 +38,5 @@
 
 </div>
 
-<!-- COLUNA DIREITA -->
-<div style="flex:1;text-align:center">
-
-<img src="./assets/Penguin-Imgur.gif" alt="gif animado" width="175" height="180" />
-
-</div>
+<div align="center"><img src="./assets/Penguin-Imgur.gif" alt="gif animado" width="175" height="180" /><div>
 </div>
